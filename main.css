@@ -1,0 +1,95 @@
+::-webkit-scrollbar{
+    display: none;
+}
+
+
+
+#first_cards{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    overflow-x: scroll;
+    
+
+}
+#first_cards .card{
+    /* width: 300px; */
+    min-width: 300px;
+    height: 400px;
+    padding: 20px 20px;
+    /* background-color: rgb(234, 234, 231); */
+}
+/* #first_cards .card img{
+    /* width: 100%; */
+/* } */ */
+
+
+#first_cards{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+       
+}
+
+.card_category button{
+    width: 200px;
+    height: 200px;
+    border: 1px black solid;
+  border-radius: 4px;
+}
+
+#category_cards{
+    display: flex;
+    align-items: center;
+    color: black;
+    gap: 30px;
+    overflow-x: scroll;
+   
+
+
+}
+.card_category button:hover{
+    background-color: #DB4444;
+    color: white;
+    border: none;
+
+}
+
+
+
+
+#second_cards{
+    display: flex;  
+    align-items: center;
+    gap: 100px;
+    overflow-x: scroll;
+    
+
+}
+#second_cards .card{
+    /* width: 300px; */
+    min-width: 300px;
+    height: 400px;
+
+    padding: 20px 20px;
+    /* background-color: rgb(234, 234, 231); */
+}
+
+
+#third_cards{
+    display: grid;  
+    grid-template-columns: repeat(15, 1fr);
+    align-items: center;
+    gap: 100px;
+    overflow-x: scroll;
+    
+
+}
+#third_cards .card{
+    /* width: 300px; */
+    min-width: 300px;
+    height: 400px;
+
+    padding: 20px 20px;
+    /* background-color: rgb(234, 234, 231); */
+}
