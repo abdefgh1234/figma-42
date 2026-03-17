@@ -208,9 +208,11 @@ function getProducts3(){
             
         }
         view_all_btn.innerHTML +=`
-               <a href="wishlist/wishlist.html"><button >
+               <a href="wishlist/wishlist.html">
+               <button>
                View All Products 
-            </button></a>
+            </button>
+            </a>
             `
         
 
